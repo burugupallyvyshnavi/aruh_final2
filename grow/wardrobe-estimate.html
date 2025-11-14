@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wardrobe Estimate | Aruh Koncepts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="estimate-navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Aruh Koncepts">
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div class="progress-container">
+  <div class="progress-bar">
+    <div class="progress" id="wardrobe-progress"></div>
+
+    <div class="wardrobe-progress-step active"></div>
+    <div class="wardrobe-progress-step"></div>
+    <div class="wardrobe-progress-step"></div>
+    <div class="wardrobe-progress-step"></div>
+  </div>
+</div>
+
+<!-- FORM -->
+<div class="form-wrapper">
+
+  <!-- STEP 1 -->
+  <div class="form-step wardrobe-step active">
+    <h2>Select Wardrobe Type</h2>
+    <p>Choose the preferred style for your wardrobe.</p>
+
+    <label class="option"><input type="radio" name="wardrobeType"> Sliding Door</label>
+    <label class="option"><input type="radio" name="wardrobeType"> Hinged Door</label>
+    <label class="option"><input type="radio" name="wardrobeType"> Walk-in Wardrobe</label>
+
+    <button class="wardrobe-next next-btn">Next</button>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="form-step wardrobe-step">
+    <h2>Select Material Finish</h2>
+    <p>Pick the finish style for your wardrobe.</p>
+
+    <label class="option"><input type="radio" name="finish"> Laminate</label>
+    <label class="option"><input type="radio" name="finish"> Veneer</label>
+    <label class="option"><input type="radio" name="finish"> Acrylic</label>
+    <label class="option"><input type="radio" name="finish"> PU Finish</label>
+
+    <div class="btns">
+      <button class="wardrobe-back back-btn">Back</button>
+      <button class="wardrobe-next next-btn">Next</button>
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="form-step wardrobe-step">
+    <h2>Select Storage Features</h2>
+    <p>Choose additional storage features.</p>
+
+    <label class="option"><input type="checkbox"> Mirrors</label>
+    <label class="option"><input type="checkbox"> Shoe Rack</label>
+    <label class="option"><input type="checkbox"> Drawer Units</label>
+    <label class="option"><input type="checkbox"> Hanging Rods</label>
+
+    <div class="btns">
+      <button class="wardrobe-back back-btn">Back</button>
+      <button class="wardrobe-next next-btn">Next</button>
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="form-step wardrobe-step">
+    <h2>Your estimate is almost ready</h2>
+    <p>Please share your details to receive the estimate.</p>
+
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email ID">
+
+    <div class="phone-field">
+      <img src="https://flagcdn.com/w20/in.png">
+      <span>+91</span>
+      <input type="tel" placeholder="Phone number">
+    </div>
+
+    <label class="checkbox">
+      <input type="checkbox"> Send me updates on WhatsApp
+    </label>
+
+    <div class="btns">
+      <button class="wardrobe-back back-btn">Back</button>
+      <button class="submit-btn">Submit</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

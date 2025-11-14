@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen Estimate | Aruh Koncepts</title>
+
+  <!-- Your global CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Kitchen-only CSS -->
+  <link rel="stylesheet" href="kitchen.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR (same as other pages) -->
+  <div class="estimate-navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Aruh Koncepts">
+    </div>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress-container">
+    <div class="progress-bar">
+      <div class="progress" id="k-progress"></div>
+
+      <div class="k-progress-step active"></div>
+      <div class="k-progress-step"></div>
+      <div class="k-progress-step"></div>
+      <div class="k-progress-step"></div>
+    </div>
+  </div>
+
+  <!-- KITCHEN FORM -->
+  <div class="kitchen-form-wrapper">
+
+    <!-- STEP 1 -->
+    <div class="kitchen-step active">
+      <h2>Select Kitchen Type</h2>
+
+      <label class="k-option"><input type="radio" name="kitchenType"> Straight Kitchen</label>
+      <label class="k-option"><input type="radio" name="kitchenType"> L-Shaped Kitchen</label>
+      <label class="k-option"><input type="radio" name="kitchenType"> U-Shaped Kitchen</label>
+      <label class="k-option"><input type="radio" name="kitchenType"> Parallel Kitchen</label>
+
+      <button class="k-next next-btn">Next</button>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="kitchen-step">
+      <h2>Select Countertop Material</h2>
+
+      <label class="k-option"><input type="radio" name="countertop"> Granite</label>
+      <label class="k-option"><input type="radio" name="countertop"> Quartz</label>
+      <label class="k-option"><input type="radio" name="countertop"> Marble</label>
+      <label class="k-option"><input type="radio" name="countertop"> Solid Surface</label>
+
+      <div class="k-btns">
+        <button class="k-back back-btn">Back</button>
+        <button class="k-next next-btn">Next</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="kitchen-step">
+      <h2>Select Storage Options</h2>
+
+      <label class="k-option"><input type="checkbox"> Tall Unit</label>
+      <label class="k-option"><input type="checkbox"> Pantry Unit</label>
+      <label class="k-option"><input type="checkbox"> Cutlery Unit</label>
+      <label class="k-option"><input type="checkbox"> Bottle Pullout</label>
+
+      <div class="k-btns">
+        <button class="k-back back-btn">Back</button>
+        <button class="k-next next-btn">Next</button>
+      </div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="kitchen-step">
+      <h2>Your estimate is almost ready</h2>
+
+      <input type="text" class="k-field" placeholder="Name">
+      <input type="email" class="k-field" placeholder="Email ID">
+
+      <div class="k-phone-field">
+        <img src="https://flagcdn.com/w20/in.png">
+        <span>+91</span>
+        <input type="tel" class="k-phone-input" placeholder="Phone number">
+      </div>
+
+      <label class="k-check"><input type="checkbox"> Send me updates on WhatsApp</label>
+
+      <div class="k-btns">
+        <button class="k-back back-btn">Back</button>
+        <button class="submit-btn">Submit</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
